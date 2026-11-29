@@ -1,0 +1,2 @@
+# 根据暂存的资源更新版本号，保留未暂存的业务逻辑与模板修改
+node scripts/update-versions.js --staged
